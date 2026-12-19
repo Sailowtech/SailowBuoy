@@ -1,6 +1,6 @@
-# WALTI surface buoy
+# SailowBuoy
 
-A self-powered surface buoy for the WALTI profiler (Sailowtech / EPFL, autumn semester 2026).
+Surface buoy for the WALTI profiler. A self-powered surface buoy for the WALTI profiler (Sailowtech / EPFL, autumn semester 2026).
 The buoy carries a weather station and its data logger, holds the WALTI, leaves a free space
 to lift it for maintenance, and runs on its own solar energy. It was built at the SPOT and
 tested on Lake Lucerne on 3 December 2026.
