@@ -13,14 +13,17 @@
 
 ![Wiring](../report/images/wiring.png)
 
-| Wire | Function | Connected to |
+| Station wire | Function | Connected to |
 |---|---|---|
-| red | + 12 V | MPPT 1 LOAD + |
-| green | GND | MPPT 1 LOAD − |
-| white | RS485 A | logger A (Wago) |
-| blue | RS485 B | logger B (Wago) |
+| 8 red | Vin + (12 V) | MPPT 1 LOAD + |
+| 2 brown | Vin − | MPPT 1 LOAD − |
+| 3 green | GND | MPPT 1 LOAD − |
+| 1 white | RS485 A | logger terminal 7 (A), via Wago |
+| 7 blue | RS485 B | logger terminal 8 (B), via Wago |
 | 5 grey, 6 pink | heating, needs 24 V | **not connected**, insulated (the buoy runs on 12 V) |
 | 4 yellow | not needed for RS485 | insulated |
+
+Data logger (S2100): terminal 1 (12 V) → MPPT 1 LOAD +, terminal 11 (GND) → MPPT 1 LOAD −.
 
 ### How A and B were identified
 
