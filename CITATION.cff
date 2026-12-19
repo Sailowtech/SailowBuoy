@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite it as below."
+title: "SailowBuoy: a self-powered weather-station buoy for the WALTI lake profiler"
+type: dataset
+authors:
+  - family-names: Maisonhaute
+    given-names: Sara
+    affiliation: "EPFL; Sailowtech"
+version: "1.0"
+date-released: "2026-12-19"
+license: CC-BY-4.0
+repository-code: "https://github.com/Sailowtech/SailowBuoy"
+abstract: >-
+  Design, fabrication, field test and documentation of a self-powered surface buoy
+  for the WALTI autonomous lake profiler. The buoy carries a SenseCAP ONE S500
+  weather station and a SenseCAP S2100 data logger, holds the WALTI and is powered
+  by two 50 Wp solar panels. The repository contains the semester report (LaTeX),
+  the Fusion 360 CAD of the tested design (v6) and of the next version (vfuture),
+  the electrical wiring, and the mass budget and stability calculation.
+keywords:
+  - buoy
+  - lake profiler
+  - WALTI
+  - weather station
+  - limnology
+  - solar power
+  - stability

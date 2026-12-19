@@ -50,3 +50,9 @@ tested on Lake Lucerne on 3 December 2026.
 ## Compiling the report
 
 The report is written for Overleaf (pdfLaTeX + BibTeX). Locally: `cd report && latexmk -pdf main.tex`.
+
+## Citing and license
+
+Cite this work with the DOI given by Zenodo (see the badge once the first release is archived),
+or with the "Cite this repository" button on GitHub (from `CITATION.cff`).
+Content licensed under [CC BY 4.0](LICENSE).
