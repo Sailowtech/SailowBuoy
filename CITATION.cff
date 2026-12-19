@@ -1,5 +1,10 @@
 cff-version: 1.2.0
-message: "If you use this material, please cite it as below."
+message: >-
+  If you use this material, please cite it as below. Developed by Sailowtech
+  in collaboration with the SENSE Lab (EPFL) and Eawag. Supervision: Jérôme
+  Chappellaz and Sébastien Lavanchy (EPFL, SENSE Lab). Collaboration at Eawag:
+  Damien Bouffard and Christian Dinkel. Contributions: Tom Romand and
+  Hippolyte Desit (Sailowtech).
 title: "SailowBuoy: a self-powered weather-station buoy for the WALTI lake profiler"
 type: dataset
 authors:
@@ -18,6 +23,8 @@ abstract: >-
   by two 50 Wp solar panels. The repository contains the semester report (LaTeX),
   the Fusion 360 CAD of the tested design (v6) and of the next version (vfuture),
   the electrical wiring, and the mass budget and stability calculation.
+  Developed in collaboration with the SENSE Lab (EPFL) and Eawag, with
+  contributions from Tom Romand and Hippolyte Desit (Sailowtech).
 keywords:
   - buoy
   - lake profiler
@@ -26,3 +33,6 @@ keywords:
   - limnology
   - solar power
   - stability
+  - Eawag
+  - SENSE Lab
+  - Sailowtech

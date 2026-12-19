@@ -53,6 +53,14 @@ tested on Lake Lucerne on 3 December 2026.
 
 The report is written for Overleaf (pdfLaTeX + BibTeX). Locally: `cd report && latexmk -pdf main.tex`.
 
+## Collaboration
+
+Developed by Sailowtech in collaboration with the **SENSE Lab (EPFL)** and **Eawag**.
+
+- Supervision: Jérôme Chappellaz and Sébastien Lavanchy (EPFL, SENSE Lab)
+- Eawag: Damien Bouffard and Christian Dinkel
+- Contributions: Tom Romand and Hippolyte Desit (Sailowtech)
+
 ## Citing and license
 
 Cite this work with its DOI, [10.5281/zenodo.25425357](https://doi.org/10.5281/zenodo.25425357)
