@@ -9,5 +9,6 @@
 *.fdb_latexmk
 *.synctex.gz
 *.pdf
+!report/*.pdf
 __pycache__/
 *.png.tmp

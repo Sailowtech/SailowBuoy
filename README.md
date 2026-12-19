@@ -7,14 +7,14 @@ The buoy carries a weather station and its data logger, holds the WALTI, leaves 
 to lift it for maintenance, and runs on its own solar energy. It was built at the SPOT and
 tested on Lake Lucerne on 3 December 2026.
 
-![Buoy on Lake Lucerne](report/images/ft_after.jpg)
+![Buoy on Lake Lucerne](docs/images/ft_after.jpg)
 
 ## Contents
 
 | Folder | What is in it |
 |---|---|
 | [`cad/`](cad/) | Fusion designs **mounting_v6** (as tested) and **mounting_vfuture** (next version), as `.f3d` and `.step`, plus the 3D-printed parts |
-| [`report/`](report/) | Semester report (LaTeX, Overleaf project): `main.tex`, `references.bib`, `EPFL.cls`, `images/` |
+| [`report/`](report/Walti_buoy_Report_Sara_Maisonhaute.pdf) | Semester report (PDF, 31 pages) |
 | [`docs/`](docs/) | Technical notes: [components](docs/components.md), [electrical wiring](docs/wiring.md), [energy and stability](docs/energy-and-stability.md) |
 | [`scripts/`](scripts/) | Python scripts: mass budget and ballast (`stability.py`), righting torque diagram (`righting_torque.py`) |
 
@@ -49,9 +49,6 @@ tested on Lake Lucerne on 3 December 2026.
 - Speed calibration of the WALTI in the lake (February 2027). The firmware lives in the
   WALTI repository (`15_surf`, SWITCH GitLab), not here.
 
-## Compiling the report
-
-The report is written for Overleaf (pdfLaTeX + BibTeX). Locally: `cd report && latexmk -pdf main.tex`.
 
 ## Collaboration
 

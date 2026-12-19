@@ -1,6 +1,6 @@
 # Electrical wiring (as built)
 
-![Circuit](../report/images/circuit.png)
+![Circuit](images/circuit.png)
 
 - **MPPT 1:** panel 1, battery 1, LOAD → weather station + data logger.
 - **MPPT 2:** panel 2, battery 2, LOAD → free (planned for the future LED lamp).
@@ -11,7 +11,7 @@
 
 ## Weather station cable (SenseCAP ONE S500)
 
-![Wiring](../report/images/wiring.png)
+![Wiring](images/wiring.png)
 
 | Station wire | Function | Connected to |
 |---|---|---|
