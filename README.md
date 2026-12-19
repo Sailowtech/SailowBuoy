@@ -11,6 +11,7 @@ tested on Lake Lucerne on 3 December 2026.
 
 | Folder | What is in it |
 |---|---|
+| [`cad/`](cad/) | Fusion designs **mounting_v6** (as tested) and **mounting_vfuture** (next version), as `.f3d` and `.step`, plus the 3D-printed parts |
 | [`report/`](report/) | Semester report (LaTeX, Overleaf project): `main.tex`, `references.bib`, `EPFL.cls`, `images/` |
 | [`docs/`](docs/) | Technical notes: [components](docs/components.md), [electrical wiring](docs/wiring.md), [energy and stability](docs/energy-and-stability.md) |
 | [`scripts/`](scripts/) | Python scripts: mass budget and ballast (`stability.py`), righting torque diagram (`righting_torque.py`) |
@@ -27,6 +28,10 @@ tested on Lake Lucerne on 3 December 2026.
   its weight acts). See [energy and stability](docs/energy-and-stability.md).
 
 ## Versions of the CAD (Fusion)
+
+| mounting_v6 (as tested) | mounting_vfuture (next) |
+|---|---|
+| ![v6](cad/mounting_v6.png) | ![vfuture](cad/mounting_vfuture.png) |
 
 | Version | Description |
 |---|---|
