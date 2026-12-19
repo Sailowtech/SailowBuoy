@@ -1,5 +1,7 @@
 # SailowBuoy
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25425357.svg)](https://doi.org/10.5281/zenodo.25425357)
+
 A self-powered surface buoy for the WALTI profiler (Sailowtech / EPFL, autumn semester 2026).
 The buoy carries a weather station and its data logger, holds the WALTI, leaves a free space
 to lift it for maintenance, and runs on its own solar energy. It was built at the SPOT and
@@ -53,6 +55,6 @@ The report is written for Overleaf (pdfLaTeX + BibTeX). Locally: `cd report && l
 
 ## Citing and license
 
-Cite this work with the DOI given by Zenodo (see the badge once the first release is archived),
-or with the "Cite this repository" button on GitHub (from `CITATION.cff`).
+Cite this work with its DOI, [10.5281/zenodo.25425357](https://doi.org/10.5281/zenodo.25425357)
+(always points to the latest version), or with the "Cite this repository" button on GitHub (from `CITATION.cff`).
 Content licensed under [CC BY 4.0](LICENSE).

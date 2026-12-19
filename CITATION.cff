@@ -9,6 +9,7 @@ authors:
 version: "1.0"
 date-released: "2026-12-19"
 license: CC-BY-4.0
+doi: "10.5281/zenodo.25425357"
 repository-code: "https://github.com/Sailowtech/SailowBuoy"
 abstract: >-
   Design, fabrication, field test and documentation of a self-powered surface buoy
